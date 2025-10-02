@@ -5,9 +5,9 @@ cd Images
 python3 -m http.server 9900
 ```
 
-Then run
+Then run the following in the directory containing this repository
 
 ```
-./build.sh
+meta-ettus/build.sh
 ```
 
